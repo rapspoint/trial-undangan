@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan Zikha & Rizki</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Audio Element -->
+    <audio id="bg-music" loop>
+        <source src="https://cdn.pixabay.com/download/audio/2022/10/25/audio_2448374d89.mp3?filename=beautiful-romantic-piano-124376.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Cover Overlay -->
+    <div id="cover" class="cover">
+        <div class="cover-content fade-in-up">
+            <h3 class="wedding-of">The Wedding Of</h3>
+            <h1 class="names-cover">Zikha & Rizki</h1>
+            <p class="kepada">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+            <h2 id="guest-name" class="guest-name">Tamu Undangan</h2>
+            <p class="apology">*Mohon maaf apabila ada kesalahan penulisan nama/gelar</p>
+            <button id="open-btn" class="btn-open"><i class="fa-solid fa-envelope-open-text"></i> Buka Undangan</button>
+        </div>
+        <!-- Cover Slideshow Background -->
+        <div id="cover-slideshow" class="bg-slideshow"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="hidden">
+        
+        <!-- Hero Section -->
+        <section class="hero">
+            <div id="hero-slideshow" class="bg-slideshow"></div>
+            <div class="hero-text">
+                <h3 class="wedding-of">Pernikahan</h3>
+                <h1 class="names-hero">Zikha & Rizki</h1>
+                <p class="date-hero">18 . 09 . 2026</p>
+            </div>
+        </section>
+
+        <!-- Profile Section -->
+        <section class="profile padding-section">
+            <div class="container text-center">
+                <p class="bismillah">"Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu isteri-isteri dari jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya diantaramu rasa kasih dan sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda bagi kaum yang berfikir."</p>
+                <p class="quran-ref">(QS. Ar-Rum: 21)</p>
+                
+                <div class="couple-wrap">
+                    <div class="couple bride">
+                        <img src="https://blogger.googleusercontent.com/img/a/AVvXsEi1-FAabcP92101deYtRedjmIyg9_KCRAa1vQRno_dcdjWEoBzmn2-B3JqxicLPLfZuyWkMU3yM0xqpKS1R7j29r7Gn786yLQdlM5EIkBdo-FEicEj-bLN5maeun6SbFZmOxMMePsSzXWPo-lCN0MpEcXSHiL-1Yl8iyCfHhoDojw-RhwSQcUnlkJyWE7W5" alt="Zikha" class="couple-img">
+                        <h2 class="couple-name">Zikha Alfin Nabila</h2>
+                        <p class="parents">Putri Bapak Sutrisno dan Ibuk Maghfiroh</p>
+                        <p class="address">Candi RT 008 RW 001 Beji, Andong, Boyolali</p>
+                    </div>
+                    
+                    <h1 class="ampersand">&</h1>
+                    
+                    <div class="couple groom">
+                        <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgOh7UHuJq7aoJgXxKc80VAOQYIGtes3FgO2X6CmgryT6ztRzx3ZHDhYxVe5UN1lG0fwq4WQftlYt0XwWq3sOTpkSRsJJWFWl6MvLmIxAKtMvwaGaigtsz3wLn-x5xT89sKMShJ8k8G7YCgVl7Ze9bXyl14bFlcUz6Yj_qO7G3Hh5S0o4maqkfTB0k-wmBF" alt="Rizki" class="couple-img">
+                        <h2 class="couple-name">Rizki Aji Pratama</h2>
+                        <p class="parents">Putra Bapak Wahyono dan Ibu Suratmi</p>
+                        <p class="address">Gejugan RT 006 RW 001 Pelemrejo, Andong, Boyolali</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Event Section -->
+        <section class="event padding-section">
+            <div class="container text-center">
+                <h2 class="section-title">Jadwal Acara</h2>
+                
+                <div class="event-cards">
+                    <div class="card">
+                        <i class="fa-solid fa-ring icon-event"></i>
+                        <h3>Akad Nikah</h3>
+                        <p class="event-date">Jum'at, 18 September 2026</p>
+                        <p class="event-time">08.00 WIB - Selesai</p>
+                    </div>
+                    
+                    <div class="card">
+                        <i class="fa-solid fa-champagne-glasses icon-event"></i>
+                        <h3>Resepsi</h3>
+                        <p class="event-date">Minggu, 20 September 2026</p>
+                        <p class="event-time">10.00 WIB - Selesai</p>
+                        <p class="event-location">Di Kediaman Mempelai Wanita<br>Candi RT 008 RW 001 Beji, Andong, Boyolali</p>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <a href="https://maps.app.goo.gl/wDudEX2nVBFKDEgw7" target="_blank" class="btn-map"><i class="fa-solid fa-map-location-dot"></i> Buka Google Maps</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery padding-section">
+            <div class="container text-center">
+                <h2 class="section-title">Galeri Kami</h2>
+                <div class="gallery-wrapper">
+                    <div class="gallery-slot" id="slot-1"></div>
+                    <div class="gallery-slot" id="slot-2"></div>
+                    <div class="gallery-slot" id="slot-3"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wedding Gift Section -->
+        <section class="gift padding-section">
+            <div class="container text-center">
+                <h2 class="section-title">Wedding Gift</h2>
+                <p class="gift-desc">Doa Restu Anda merupakan karunia yang sangat berarti bagi kami. Namun, jika Anda ingin memberikan tanda kasih, dapat melalui fitur di bawah ini:</p>
+                
+                <div class="gift-cards">
+                    <!-- DANA Zikha -->
+                    <div class="card gift-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/72/Logo_dana_blue.svg" alt="DANA" class="bank-logo">
+                        <p class="account-name">A.n Zikha Alfin Nabila</p>
+                        <p class="account-number" id="dana-zikha">085726840116</p>
+                        <button class="btn-copy" onclick="copyToClipboard('dana-zikha')"><i class="fa-regular fa-copy"></i> Salin</button>
+                    </div>
+                    <!-- DANA Rizki -->
+                    <div class="card gift-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/72/Logo_dana_blue.svg" alt="DANA" class="bank-logo">
+                        <p class="account-name">A.n Rizki Aji Pratama</p>
+                        <p class="account-number" id="dana-rizki">081233858544</p>
+                        <button class="btn-copy" onclick="copyToClipboard('dana-rizki')"><i class="fa-regular fa-copy"></i> Salin</button>
+                    </div>
+                    <!-- SeaBank Zikha -->
+                    <div class="card gift-card">
+                        <h3 class="bank-name">SeaBank</h3>
+                        <p class="account-name">A.n Zikha Alfin Nabila</p>
+                        <p class="account-number" id="sea-zikha">901181200071</p>
+                        <button class="btn-copy" onclick="copyToClipboard('sea-zikha')"><i class="fa-regular fa-copy"></i> Salin</button>
+                    </div>
+                    <!-- SeaBank Rizki -->
+                    <div class="card gift-card">
+                        <h3 class="bank-name">SeaBank</h3>
+                        <p class="account-name">A.n Rizki Aji Pratama</p>
+                        <p class="account-number" id="sea-rizki">901684034116</p>
+                        <button class="btn-copy" onclick="copyToClipboard('sea-rizki')"><i class="fa-regular fa-copy"></i> Salin</button>
+                    </div>
+                    <!-- ShopeePay Zikha -->
+                    <div class="card gift-card">
+                        <h3 class="bank-name" style="color: #ee4d2d;">ShopeePay</h3>
+                        <p class="account-name">A.n Zikha Alfin Nabila</p>
+                        <p class="account-number" id="spay-zikha">085726840116</p>
+                        <button class="btn-copy" onclick="copyToClipboard('spay-zikha')"><i class="fa-regular fa-copy"></i> Salin</button>
+                    </div>
+                    <!-- ShopeePay Rizki -->
+                    <div class="card gift-card">
+                        <h3 class="bank-name" style="color: #ee4d2d;">ShopeePay</h3>
+                        <p class="account-name">A.n Rizki Aji Pratama</p>
+                        <p class="account-number" id="spay-rizki">081233858544</p>
+                        <button class="btn-copy" onclick="copyToClipboard('spay-rizki')"><i class="fa-regular fa-copy"></i> Salin</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container text-center">
+                <h2>Terima Kasih</h2>
+                <p>Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.</p>
+                <h1 class="names-cover" style="font-size: 2.5rem; margin-top: 20px;">Zikha & Rizki</h1>
+            </div>
+        </footer>
+        
+        <!-- Floating Music Control -->
+        <button id="music-control" class="music-control"><i class="fa-solid fa-music"></i></button>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
